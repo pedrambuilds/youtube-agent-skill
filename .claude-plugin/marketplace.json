@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "youtube-agent-skill",
+  "description": "The YouTube agent skill pack for Claude, by pedrambuilds",
+  "owner": {
+    "name": "pedrambuilds",
+    "url": "https://github.com/pedrambuilds"
+  },
+  "plugins": [
+    {
+      "name": "youtube-agent",
+      "description": "Twelve Claude skills that run your YouTube channel with you, including thumbnails to test, Shorts from long videos, and a Studio trick that finds where people stop watching.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/pedrambuilds/youtube-agent-skill"
+    }
+  ]
+}

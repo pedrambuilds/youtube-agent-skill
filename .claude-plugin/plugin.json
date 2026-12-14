@@ -1,0 +1,21 @@
+{
+  "name": "youtube-agent",
+  "description": "Twelve Claude skills that run your YouTube channel with you: whole scripts in your voice, ten titles from thirty proven formulas, three thumbnails to test, five Shorts from every long video, comment replies, descriptions with chapters, and a Studio trick that finds the exact second people stop watching. Nothing is posted without your yes.",
+  "version": "1.0.0",
+  "author": {
+    "name": "pedrambuilds",
+    "url": "https://github.com/pedrambuilds"
+  },
+  "homepage": "https://github.com/pedrambuilds/youtube-agent-skill",
+  "repository": "https://github.com/pedrambuilds/youtube-agent-skill",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "shorts",
+    "thumbnails",
+    "titles",
+    "scripts",
+    "retention",
+    "humanizer"
+  ]
+}
