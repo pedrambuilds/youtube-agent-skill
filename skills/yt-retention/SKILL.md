@@ -19,7 +19,10 @@ read: change nothing in Studio.
 
 ## For each video
 
-Ask how many recent videos to go through (default: the last five long ones).
+Go through every video on the channel, newest first: long videos and
+Shorts. Count them in **Content** first and say how many there are; if the
+user names fewer, do those. A Shorts curve can sit above 100% because people
+rewatch: the drops still count the same way.
 
 1. **studio.youtube.com**, **Content**, open the video, **Analytics**, tab
    **Engagement**. Find the **audience retention** graph (and the "key
