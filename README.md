@@ -91,6 +91,7 @@ youtube-agent@youtube-agent-skill`.
 | Stats | `/yt-stats` | Your week in Studio: what moved, what to repeat, what to stop. |
 | Plan | `/yt-plan` | Your upload week, timed to when your viewers are on YouTube. |
 | Humanizer | `/yt-human` | Takes the AI tells out of anything it writes. |
+| Korean channel | `/yt-ko` | Korean-channel mode for the other skills: 25 Korean title formulas, a title check by phone width (Hangul counts double), and a check for Korean AI tells (translationese, stock phrases, repeated endings). |
 
 ## Try a script
 
